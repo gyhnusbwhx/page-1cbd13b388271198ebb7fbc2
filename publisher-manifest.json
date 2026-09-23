@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "2a0dcbea6b6493c997a6f3a2",
+  "owner": "gyhnusbwhx",
+  "repo": "page-1cbd13b388271198ebb7fbc2",
+  "title": "亏钱机场",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1cbd13b388271198ebb7fbc2",
+      "a": "亏钱机场",
+      "b": "2027最新官网",
+      "entity": "亏钱机场",
+      "brand": "亏钱机场",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "fcf5c42c840349e145b6768505b9956a703bf70d37c2c76206e0a79bc32b384f",
+      "content": {
+        "primary_entity": "亏钱机场",
+        "keyword1": "亏钱机场",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，降低订阅导入难度。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "选好套餐后按当前设备安装对应客户端，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选定套餐开始使用",
+          "AI_DESCRIPTION": "，亏钱机场为海外加速场景提供多种订阅套餐，基础版、旗舰版与团队版分别对应不同流量需求与设备数量。选择时可以先确认常用设备数量，再按每月流量上限匹配套餐，最后参考对应客户端的订阅导入方式完成配置。",
+          "AI_FEATURES_INTRO": "从流量、设备与订阅周期三个角度快速理解套餐差异。",
+          "AI_FEATURES_TITLE": "套餐选择与使用要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、支持 3 台设备，适合单人轻量使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、支持 5 台设备，含 IPLC 专线游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、支持 20 台设备，适合多设备协作场景。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TITLE_2": "按设备定档位",
+          "AI_FEATURE_TITLE_3": "按周期看成本",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到配置订阅的过程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "亏钱机场面向需要海外加速的用户提供多档订阅方案，基础版、旗舰版和团队版覆盖从个人到团队的不同流量与设备需求。了解套餐差异、选择客户端并配置订阅，即可按需使用。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备需求",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，年付 ¥150/年",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月，年付 ¥350/年",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月，年付 ¥850/年",
+          "AI_PLANS_INTRO": "对比流量、设备数与专线权益，按实际使用强度选择合适档位。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数量，在基础版、旗舰版、团队版中确定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐包含的流量额度、设备上限与节点类型，确认是否符合使用场景。",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅地址，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "亏钱机场套餐一览",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅选择、设备限制、付费周期与线路差异。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版主要差在哪里？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备，节点为普通线路池；旗舰版每月 300GB、支持 5 台设备，并提供全节点原生流媒体解锁和 IPLC 专线游戏加速优化。",
+          "AI_FAQ_QUESTION_2": "团队版可以多少台设备同时在线？",
+          "AI_FAQ_ANSWER_2": "团队版支持 20 台设备同时在线，每月 1000GB 流量，并提供 VIP 专属高带宽节点与专属客户经理服务，适合多人或小型团队使用。",
+          "AI_FAQ_QUESTION_3": "按年付能节省多少？",
+          "AI_FAQ_ANSWER_3": "按年付基础版为 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，相比月付约等于省下两个月费用。",
+          "AI_FAQ_QUESTION_4": "手机和电脑能同时使用吗？",
+          "AI_FAQ_ANSWER_4": "可以，同一订阅在支持设备数范围内可多端同时在线。基础版 3 台、旗舰版 5 台、团队版 20 台，覆盖常见手机、平板与电脑。",
+          "AI_FAQ_QUESTION_5": "IPLC 专线适合什么场景？",
+          "AI_FAQ_ANSWER_5": "IPLC 专线在旗舰版及以上提供，对延迟敏感的游戏加速和稳定流媒体播放更友好。日常浏览基础版普通线路即可满足。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "chuanyunjianjc.com",
+    "host": "chuanyunjianjc.com"
+  },
+  "file_hashes": {
+    "index.html": "5f9e8ccc85698a514db63bee82122d32051594ee71596199d4dbb5e904affa65",
+    "sitemap.xml": "9a4f025d26137f052db5c5584bad50867e60d69f9387b59b73c071327e6c8439",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d0bb5a5c4260f37595f438f4c63b51cb1f2fb98fb48efc32f1856e4a46640f64",
+    "robots.txt": "9b031192cb0fea9260e759192c9ab1f45923a8bc4b101eae9337d0b5b4767d73",
+    "ee6f3f7a5057102f36847a95c88e482c.txt": "da824f06df98dbf5dfd03747a9a3461d80767b97ca45854b2320104cab244993"
+  },
+  "revision": "26f28d151aefaae21ef4a64934d4fbd139170c256079e556bb7f662e582da9e5"
+}
